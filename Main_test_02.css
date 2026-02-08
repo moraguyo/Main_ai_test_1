@@ -1,0 +1,666 @@
+/* CMS Full-Width Breakout */
+.cms-content-root {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+.grace-church-main {
+    min-height: 100vh;
+    background-color: #FFFFFF;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    color: #111827;
+    line-height: 1.5;
+}
+
+.grace-max-width {
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .grace-max-width {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+
+/* Header */
+.grace-header {
+    height: 4rem;
+    border-bottom: 1px solid #F3F4F6;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: #FFFFFF;
+    z-index: 50;
+}
+
+.grace-header-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grace-logo {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.grace-nav-desktop {
+    display: none;
+    gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+    .grace-nav-desktop {
+        display: flex;
+    }
+}
+
+.grace-nav-link {
+    font-size: 15px;
+    color: #374151;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.grace-nav-link:hover {
+    color: #111827;
+}
+
+.grace-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.grace-icon-button {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #374151;
+    transition: background-color 0.2s;
+}
+
+.grace-icon-button:hover {
+    background-color: #F9FAFB;
+}
+
+.lg-hidden {
+    display: block;
+}
+
+@media (min-width: 1024px) {
+    .lg-hidden {
+        display: none;
+    }
+}
+
+/* Mobile Menu */
+.grace-mobile-menu {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.grace-mobile-menu.active {
+    display: block;
+    opacity: 1;
+}
+
+.grace-mobile-menu-content {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    max-width: 300px;
+    background-color: #FFFFFF;
+    padding: 2rem;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+}
+
+.grace-mobile-menu-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.grace-nav-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.grace-mobile-nav-link {
+    font-size: 1.25rem;
+    color: #111827;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Hero */
+.grace-hero {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.grace-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-color: #000;
+}
+
+.grace-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+}
+
+.grace-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: #FFFFFF;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.grace-hero-title {
+    font-family: 'Georgia', serif;
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.grace-hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    color: #E5E7EB;
+    letter-spacing: 0.025em;
+}
+
+/* Section Commons */
+.grace-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+    .grace-section {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+}
+
+.grace-section-title {
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+    .grace-section-title {
+        font-size: 3rem;
+    }
+}
+
+.grace-section-title-large {
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+@media (min-width: 768px) {
+    .grace-section-title-large {
+        font-size: 3rem;
+    }
+}
+
+.grace-section-desc {
+    font-size: 1.125rem;
+    color: #4B5563;
+    margin-bottom: 1.5rem;
+}
+
+.grace-section-desc-large {
+    font-size: 1.125rem;
+    color: #4B5563;
+}
+
+/* Grid */
+.grace-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 1024px) {
+    .grace-grid-2 {
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+    }
+}
+
+.grace-grid-5 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .grace-grid-5 {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 3rem;
+    }
+}
+
+.span-2 {
+    grid-column: span 1;
+}
+
+.span-3 {
+    grid-column: span 1;
+}
+
+@media (min-width: 1024px) {
+    .span-2 {
+        grid-column: span 2;
+    }
+    .span-3 {
+        grid-column: span 3;
+    }
+}
+
+.mobile-grid-1 {
+    grid-template-columns: 1fr !important;
+}
+
+@media (min-width: 768px) {
+    .mobile-grid-1 {
+        grid-template-columns: 1fr 1fr !important;
+    }
+}
+
+/* Components */
+.grace-content-block {
+    margin-bottom: 2rem;
+}
+
+.grace-more-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #111827;
+    text-decoration: none;
+    font-weight: 500;
+    transition: gap 0.2s;
+}
+
+.grace-more-link:hover {
+    gap: 1rem;
+}
+
+.grace-image-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.grace-aspect-4-3 {
+    aspect-ratio: 4 / 3;
+}
+
+.grace-aspect-3-4 {
+    aspect-ratio: 3 / 4;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.rounded-sm {
+    border-radius: 0.125rem;
+}
+
+.grace-hover-scale {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s;
+}
+
+.grace-hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.gap-1rem {
+    gap: 1rem;
+}
+
+.gap-2rem {
+    gap: 2rem;
+}
+
+.gap-3rem {
+    gap: 3rem;
+}
+
+.mb-1rem {
+    margin-bottom: 1rem;
+}
+
+.mb-1-5rem {
+    margin-bottom: 1.5rem;
+}
+
+.mb-2rem {
+    margin-bottom: 2rem;
+}
+
+.mb-3rem {
+    margin-bottom: 3rem;
+}
+
+.grace-card-light {
+    background-color: #F9FAFB;
+    padding: 2rem;
+    border-radius: 0.125rem;
+}
+
+.grace-card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.75rem;
+}
+
+.grace-card-desc {
+    color: #4B5563;
+}
+
+/* Full Banner */
+.grace-full-banner {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.grace-full-banner-bg {
+    position: absolute;
+    inset: 0;
+    background-color: #000;
+}
+
+.grace-banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+}
+
+.grace-banner-content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.grace-banner-text-wrapper {
+    margin-left: auto;
+    max-width: 42rem;
+    text-align: right;
+    color: #FFFFFF;
+}
+
+.grace-banner-title {
+    font-size: 2.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .grace-banner-title {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grace-banner-title {
+        font-size: 3.75rem;
+    }
+}
+
+.grace-banner-subtitle {
+    font-size: 1.125rem;
+    color: #E5E7EB;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    .grace-banner-subtitle {
+        font-size: 1.25rem;
+    }
+}
+
+.grace-banner-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-bottom: 1px solid #FFFFFF;
+    padding-bottom: 0.25rem;
+    transition: gap 0.2s;
+}
+
+.grace-banner-link:hover {
+    gap: 1rem;
+}
+
+/* News */
+.grace-news-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.75rem;
+}
+
+@media (min-width: 768px) {
+    .grace-news-title {
+        font-size: 1.875rem;
+    }
+}
+
+.grace-news-desc {
+    color: #4B5563;
+    margin-bottom: 1rem;
+    line-height: 1.625;
+}
+
+/* NextGen */
+.grace-nextgen-sub-title {
+    font-size: 1.875rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.grace-nextgen-content {
+    margin-bottom: 2rem;
+}
+
+/* Banner Card */
+.grace-banner-card {
+    position: relative;
+    height: 20rem;
+    overflow: hidden;
+    border-radius: 0.125rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.grace-banner-card-bg {
+    position: absolute;
+    inset: 0;
+    background-color: #000;
+}
+
+.grace-banner-card-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5;
+}
+
+.grace-banner-card-content {
+    position: relative;
+    z-index: 10;
+    padding: 2.5rem;
+}
+
+.grace-banner-card-title {
+    font-size: 1.875rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 0.75rem;
+}
+
+.grace-banner-card-desc {
+    color: #E5E7EB;
+    margin-bottom: 1.5rem;
+}
+
+.grace-banner-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-bottom: 1px solid #FFFFFF;
+    padding-bottom: 0.25rem;
+    transition: gap 0.2s;
+}
+
+.grace-banner-card-link:hover {
+    gap: 1rem;
+}
+
+/* Footer */
+.grace-footer {
+    background-color: #FAFAFA;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+    .grace-footer {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+}
+
+.grace-footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+    .grace-footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grace-footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4rem;
+    }
+}
+
+.grace-footer-logo {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.75rem;
+}
+
+.grace-footer-motto {
+    color: #6B7280;
+}
+
+.grace-footer-heading {
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 1rem;
+}
+
+.grace-footer-text {
+    color: #6B7280;
+    margin-bottom: 0.5rem;
+}
+
+.grace-footer-link {
+    display: block;
+    color: #6B7280;
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s;
+}
+
+.grace-footer-link:hover {
+    color: #111827;
+}
+
+.grace-footer-bottom {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #E5E7EB;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #6B7280;
+}
+
+/* Animations */
+.grace-fade-up {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.1, 0.25, 1), transform 0.8s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.grace-fade-up.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+}

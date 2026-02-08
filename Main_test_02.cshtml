@@ -1,0 +1,279 @@
+@{
+    // CMS 기본 경로 설정
+    string layoutPath = "/UserData/mhetest/Layouts/mhetest_Layout";
+    string cssFile = layoutPath + "/Contents/Main_test_02.css";
+    string jsFile = layoutPath + "/Scripts/Main_test_02_script.js";
+}
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;700&family=Inter:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+<link href="@Url.Content("~" + cssFile)" rel="stylesheet" />
+
+<div class="cms-content-root">
+    <div class="grace-church-main">
+        <!-- Header -->
+        <header class="grace-header">
+            <div class="grace-header-container">
+                <div class="grace-logo">은혜교회</div>
+
+                <nav class="grace-nav-desktop">
+                    <a href="#" class="grace-nav-link">교회소개</a>
+                    <a href="#" class="grace-nav-link">예배안내</a>
+                    <a href="#" class="grace-nav-link">설교</a>
+                    <a href="#" class="grace-nav-link">사역</a>
+                    <a href="#" class="grace-nav-link">다음세대</a>
+                    <a href="#" class="grace-nav-link">소식</a>
+                </nav>
+
+                <div class="grace-header-actions">
+                    <button class="grace-icon-button" aria-label="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    </button>
+                    <button class="grace-icon-button lg-hidden" id="mobile-menu-open" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="grace-mobile-menu" id="mobile-menu-overlay">
+            <div class="grace-mobile-menu-content">
+                <button class="grace-mobile-menu-close" id="mobile-menu-close">
+                    <span class="material-icons">close</span>
+                </button>
+                <nav class="grace-nav-mobile">
+                    <a href="#" class="grace-mobile-nav-link">교회소개</a>
+                    <a href="#" class="grace-mobile-nav-link">예배안내</a>
+                    <a href="#" class="grace-mobile-nav-link">설교</a>
+                    <a href="#" class="grace-mobile-nav-link">사역</a>
+                    <a href="#" class="grace-mobile-nav-link">다음세대</a>
+                    <a href="#" class="grace-mobile-nav-link">소식</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="grace-hero">
+            <div class="grace-hero-bg">
+                <img src="https://images.unsplash.com/photo-1682263557065-192c50c79d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b3JzaGlwJTIwY2h1cmNoJTIwcGVvcGxlJTIwcHJheWluZ3xlbnwxfHx8fDE3NzA1NTg0ODF8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Worship" class="grace-hero-img">
+            </div>
+            <div class="grace-hero-content">
+                <h1 class="grace-hero-title">Welcome to Church</h1>
+                <p class="grace-hero-subtitle">말씀과 예배로 세상을 섬기는 공동체</p>
+            </div>
+        </section>
+
+        <!-- Asymmetric Grid Section -->
+        <section class="grace-section grace-max-width">
+            <div class="grace-grid-2">
+                <!-- Left: Sermon -->
+                <div class="grace-fade-up">
+                    <div class="grace-content-block">
+                        <h2 class="grace-section-title">설교 말씀</h2>
+                        <p class="grace-section-desc">하나님의 말씀을 삶 속에서 듣고 살아냅니다.</p>
+                        <a href="#" class="grace-more-link">
+                            설교 더보기
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="grace-image-stack">
+                        <div class="grace-aspect-4-3 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1605238721408-3876d8fd3942?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvcGVuJTIwYmlibGUlMjBsaWdodCUyMHdpbmRvd3xlbnwxfHx8fDE3NzA1NTg0ODN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Bible" class="grace-hover-scale">
+                        </div>
+
+                        <div class="grace-grid-2 gap-1rem">
+                            <div class="grace-aspect-4-3 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1750688468246-4679eaea864b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGNodXJjaCUyMGludGVyaW9yJTIwc3VubGlnaHR8ZW58MXx8fHwxNzcwNTU4NDgxfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Church interior" class="grace-hover-scale">
+                            </div>
+                            <div class="grace-aspect-4-3 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1706486540611-3b4221f1c3ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3YXJtJTIwaW50ZXJpb3IlMjBzaGFkb3clMjB3YWxsfGVufDF8fHx8MTc3MDU1ODQ4M3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Interior shadow" class="grace-hover-scale">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Ministry -->
+                <div class="grace-fade-up">
+                    <div class="grace-grid-2 gap-1rem mb-1rem mobile-grid-1">
+                        <div class="grace-aspect-3-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1765309541707-4b2bf887e1ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjaHVyY2glMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDF8fHx8MTc3MDQ1MjYxNnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Church exterior" class="grace-hover-scale">
+                        </div>
+                        <div class="grace-aspect-3-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594295828534-283d0d5f8e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwYnJpZ2h0JTIwaW50ZXJpb3IlMjBhcmNoaXRlY3R1cmV8ZW58MXx8fHwxNzcwNTU4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Modern architecture" class="grace-hover-scale">
+                        </div>
+                    </div>
+
+                    <div class="grace-grid-2 gap-1rem mobile-grid-1">
+                        <div class="grace-card-light">
+                            <h3 class="grace-card-title">선교 사역</h3>
+                            <p class="grace-card-desc">복음으로 세상을 섬깁니다.</p>
+                        </div>
+                        <div class="grace-card-light">
+                            <h3 class="grace-card-title">지역 섬김</h3>
+                            <p class="grace-card-desc">이웃과 함께하는 교회</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fullscreen Banner Section -->
+        <section class="grace-full-banner">
+            <div class="grace-full-banner-bg">
+                <img src="https://images.unsplash.com/photo-1611655906612-a06e250203fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMGxhbmRzY2FwZSUyMHN1bnJpc2V8ZW58MXx8fHwxNzcwNTQ2OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Nature" class="grace-banner-img">
+            </div>
+            <div class="grace-banner-content grace-max-width">
+                <div class="grace-banner-text-wrapper grace-fade-up">
+                    <h2 class="grace-banner-title">일상 속에서 만나는<br>하나님</h2>
+                    <p class="grace-banner-subtitle">삶의 자리에서 예배가 이어지는 공동체를 꿈꿉니다.</p>
+                    <a href="#" class="grace-banner-link">
+                        교회 비전 보기
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Church News Section -->
+        <section class="grace-section grace-max-width">
+            <div class="grace-fade-up mb-3rem">
+                <h2 class="grace-section-title-large">Church News</h2>
+            </div>
+
+            <div class="grace-grid-2 gap-3rem mobile-grid-1">
+                <!-- News 1 -->
+                <div class="grace-fade-up grace-group">
+                    <div class="grace-aspect-4-3 overflow-hidden mb-1-5rem">
+                        <img src="https://images.unsplash.com/photo-1766611581020-5698e9c9ba9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFjZWZ1bCUyMG5hdHVyZSUyMHNjZW5lcnklMjBza3l8ZW58MXx8fHwxNzcwNTU4NDgyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Event" class="grace-hover-scale">
+                    </div>
+                    <h3 class="grace-news-title">2026년 신년 말씀 집회</h3>
+                    <p class="grace-news-desc">새해를 말씀으로 시작하는 은혜의 시간에 초대합니다.</p>
+                    <a href="#" class="grace-more-link">
+                        자세히 보기
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- News 2 -->
+                <div class="grace-fade-up grace-group">
+                    <div class="grace-aspect-4-3 overflow-hidden mb-1-5rem">
+                        <img src="https://images.unsplash.com/photo-1750688468246-4679eaea864b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGNodXJjaCUyMGludGVyaW9yJTIwc3VubGlnaHR8ZW58MXx8fHwxNzcwNTU4NDgxfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Retreat" class="grace-hover-scale">
+                    </div>
+                    <h3 class="grace-news-title">봄맞이 전교인 수련회</h3>
+                    <p class="grace-news-desc">말씀과 교제로 하나 되는 공동체의 시간</p>
+                    <a href="#" class="grace-more-link">
+                        자세히 보기
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Asymmetric Layout Section (Next Generation) -->
+        <section class="grace-section grace-max-width">
+            <div class="grace-grid-5">
+                <!-- Left: Big Image -->
+                <div class="grace-fade-up span-2">
+                    <div class="grace-aspect-3-4 overflow-hidden mb-1-5rem">
+                        <img src="https://images.unsplash.com/photo-1706486540611-3b4221f1c3ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3YXJtJTIwaW50ZXJpb3IlMjBzaGFkb3clMjB3YWxsfGVufDF8fHx8MTc3MDU1ODQ4M3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Community" class="grace-hover-scale">
+                    </div>
+                    <h3 class="grace-nextgen-sub-title">함께 자라는 공동체</h3>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="grace-fade-up span-3">
+                    <div class="grace-nextgen-content">
+                        <h2 class="grace-section-title-large mb-1-5rem">다음세대를 세우는 교회</h2>
+                        <p class="grace-section-desc-large mb-2rem">아이부터 청년까지, 믿음의 다음 세대를 세워갑니다.</p>
+                        <a href="#" class="grace-more-link mb-2rem">
+                            다음세대 사역 보기
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="grace-grid-2 gap-1rem mobile-grid-1">
+                        <div class="grace-aspect-4-3 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594295828534-283d0d5f8e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwYnJpZ2h0JTIwaW50ZXJpb3IlMjBhcmNoaXRlY3R1cmV8ZW58MXx8fHwxNzcwNTU4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Youth" class="grace-hover-scale">
+                        </div>
+                        <div class="grace-aspect-4-3 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1765309541707-4b2bf887e1ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjaHVyY2glMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDF8fHx8MTc3MDQ1MjYxNnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Children" class="grace-hover-scale">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Dark Banners -->
+        <section class="grace-section grace-max-width">
+            <div class="grace-grid-2 gap-2rem mobile-grid-1">
+                <!-- Banner 1 -->
+                <div class="grace-fade-up grace-banner-card grace-group">
+                    <div class="grace-banner-card-bg">
+                        <img src="https://images.unsplash.com/photo-1605238721408-3876d8fd3942?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvcGVuJTIwYmlibGUlMjBsaWdodCUyMHdpbmRvd3xlbnwxfHx8fDE3NzA1NTg0ODN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="First visit" class="grace-hover-scale">
+                    </div>
+                    <div class="grace-banner-card-content">
+                        <h3 class="grace-banner-card-title">처음 오셨나요?</h3>
+                        <p class="grace-banner-card-desc">은혜교회를 처음 방문하신 분들을 환영합니다.</p>
+                        <a href="#" class="grace-banner-card-link">
+                            처음 오신 분 안내
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Banner 2 -->
+                <div class="grace-fade-up grace-banner-card grace-group">
+                    <div class="grace-banner-card-bg">
+                        <img src="https://images.unsplash.com/photo-1766611581020-5698e9c9ba9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFjZWZ1bCUyMG5hdHVyZSUyMHNjZW5lcnklMjBza3l8ZW58MXx8fHwxNzcwNTU4NDgyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Prayer request" class="grace-hover-scale">
+                    </div>
+                    <div class="grace-banner-card-content">
+                        <h3 class="grace-banner-card-title">함께 기도해주세요</h3>
+                        <p class="grace-banner-card-desc">기도 제목을 나누고 함께 중보합니다.</p>
+                        <a href="#" class="grace-banner-card-link">
+                            기도 요청하기
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="grace-footer">
+            <div class="grace-max-width">
+                <div class="grace-footer-grid">
+                    <div>
+                        <h3 class="grace-footer-logo">은혜교회</h3>
+                        <p class="grace-footer-motto">하나님의 사랑으로 세상을 섬기는 교회</p>
+                    </div>
+                    <div>
+                        <h4 class="grace-footer-heading">예배 안내</h4>
+                        <p class="grace-footer-text">주일예배 | 오전 11시</p>
+                        <p class="grace-footer-text">수요예배 | 오후 7시 30분</p>
+                    </div>
+                    <div>
+                        <h4 class="grace-footer-heading">연락처</h4>
+                        <p class="grace-footer-text">서울시 강남구 테헤란로 123</p>
+                        <p class="grace-footer-text">02-000-0000</p>
+                    </div>
+                    <div>
+                        <h4 class="grace-footer-heading">바로가기</h4>
+                        <a href="#" class="grace-footer-link">교회소개</a>
+                        <a href="#" class="grace-footer-link">설교</a>
+                        <a href="#" class="grace-footer-link">사역</a>
+                        <a href="#" class="grace-footer-link">다음세대</a>
+                    </div>
+                </div>
+                <div class="grace-footer-bottom">
+                    © 2026 은혜교회. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+</div>
+
+<script src="@Url.Content("~" + jsFile)"></script>

@@ -197,15 +197,39 @@
 
 .grace-hero-title {
     font-family: 'Georgia', serif;
-    font-size: clamp(2.5rem, 8vw, 6rem);
+    font-size: 3.75rem;
     font-weight: 500;
     margin-bottom: 1.5rem;
 }
 
+@media (min-width: 768px) {
+    .grace-hero-title {
+        font-size: 4.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grace-hero-title {
+        font-size: 6rem;
+    }
+}
+
 .grace-hero-subtitle {
-    font-size: clamp(1rem, 2vw, 1.5rem);
+    font-size: 1.125rem;
     color: #E5E7EB;
     letter-spacing: 0.025em;
+}
+
+@media (min-width: 768px) {
+    .grace-hero-subtitle {
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grace-hero-subtitle {
+        font-size: 1.5rem;
+    }
 }
 
 /* Section Commons */
